@@ -8,7 +8,7 @@ description.en = "Privacy-focused family planner: calendar, tasks, shopping, mea
 description.de = "Datenschutzfreundlicher Familienplaner: Kalender, Aufgaben, Einkauf, Essen, Budget und mehr"
 description.fr = "Planificateur familial respectueux de la vie privée : agenda, tâches, courses, repas, budget"
 
-version = "2.97.0~ynh1"
+version = "2.99.0~ynh1"
 
 maintainers = ["ulsklyc"]
 
@@ -57,8 +57,8 @@ ram.runtime = "200M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        url = "https://github.com/ulsklyc/yuvomi/releases/download/v2.97.0/yuvomi-2.97.0-dist.tar.gz"
-        sha256 = "6c2ead8c0c1b2cfb80ff3cc6d449d8aeee8dcc3c45267e599e85b6105d022865"
+        url = "https://github.com/ulsklyc/yuvomi/releases/download/v2.99.0/yuvomi-2.99.0-dist.tar.gz"
+        sha256 = "4c8c7e93d4ab0e833c9a86f48727389f850a8e302c70b418536f459f83479df5"
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "yuvomi-.*-dist\\.tar\\.gz"
 
